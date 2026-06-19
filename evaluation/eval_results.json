@@ -1,0 +1,287 @@
+[
+  {
+    "site_name": "Wikipedia - Python (Encyclopedia)",
+    "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "ingestion_success": true,
+    "chunk_count": 220,
+    "questions": [
+      {
+        "question": "Who created the Python programming language?",
+        "retrieved_chunks": [
+          {
+            "similarity": 0.7995,
+            "preview": "[edit]Python was conceived in the late 1980s[11] by Guido van Rossum at Centrum Wiskunde & Informatica (CWI) in the Netherlands.[48] It was designed a"
+          },
+          {
+            "similarity": 0.6792,
+            "preview": "Guido van Rossum began working on Python in the late 1980s as a successor to the ABC programming language. Python 3.0, released in 2008, was a major r"
+          },
+          {
+            "similarity": 0.6421,
+            "preview": "[edit]CPython is the reference implementation of Python. This implementation is written in C, meeting the C11 standard[139] since version 3.11"
+          },
+          {
+            "similarity": 0.6352,
+            "preview": "- ^ a b \"Why was Python created in the first place?\". General Python FAQ. Python Software Foundation. Archived from the original on 24 October 2012. R"
+          },
+          {
+            "similarity": 0.602,
+            "preview": "Python (programming language)\n| This article is part of a series on |\n| Python |\n|---|\nPython is a high-level, general-purpose programming language th"
+          }
+        ],
+        "answer": "Guido van Rossum.",
+        "avg_similarity": 0.6716,
+        "top_similarity": 0.7995,
+        "grounded": true
+      },
+      {
+        "question": "When was Python first released?",
+        "retrieved_chunks": [
+          {
+            "similarity": 0.7911,
+            "preview": "[edit]Python was conceived in the late 1980s[11] by Guido van Rossum at Centrum Wiskunde & Informatica (CWI) in the Netherlands.[48] It was designed a"
+          },
+          {
+            "similarity": 0.706,
+            "preview": "Guido van Rossum began working on Python in the late 1980s as a successor to the ABC programming language. Python 3.0, released in 2008, was a major r"
+          },
+          {
+            "similarity": 0.6303,
+            "preview": "[edit]CPython is the reference implementation of Python. This implementation is written in C, meeting the C11 standard[139] since version 3.11"
+          },
+          {
+            "similarity": 0.6066,
+            "preview": "Python 3.0 was released on 3 December 2008, and was a major revision and not completely backward-compatible with earlier versions, with some new seman"
+          },
+          {
+            "similarity": 0.6001,
+            "preview": "Python 2.0 was released on 16 October 2000, featuring many new features such as list comprehensions, cycle-detecting garbage collection, reference cou"
+          }
+        ],
+        "answer": "Python was first released in 1991 as Python 0.9.0.",
+        "avg_similarity": 0.6668,
+        "top_similarity": 0.7911,
+        "grounded": true
+      },
+      {
+        "question": "What programming paradigms does Python support?",
+        "retrieved_chunks": [
+          {
+            "similarity": 0.731,
+            "preview": ". Object-oriented programming and structured programming are fully supported, and many of their features support functional programming and aspect-ori"
+          },
+          {
+            "similarity": 0.723,
+            "preview": "Python (programming language)\n| This article is part of a series on |\n| Python |\n|---|\nPython is a high-level, general-purpose programming language th"
+          },
+          {
+            "similarity": 0.699,
+            "preview": "[edit]Python is a multi-paradigm programming language"
+          },
+          {
+            "similarity": 0.6672,
+            "preview": "Python's design offers some support for functional programming in the \"Lisp tradition\". It has filter, map, and reduce functions; list comprehensions,"
+          },
+          {
+            "similarity": 0.6595,
+            "preview": "- ^ Lutz 2013, p. 17.\n- ^ Fehily, Chris (2002). Python. Peachpit Press. p. xv. ISBN 978-0-201-74884-0. Archived from the original on 17 July 2017. Ret"
+          }
+        ],
+        "answer": "Python supports multiple programming paradigms, including object-oriented programming, structured programming, functional programming, aspect-oriented programming, design by contract, and logic programming.",
+        "avg_similarity": 0.6959,
+        "top_similarity": 0.731,
+        "grounded": true
+      }
+    ]
+  },
+  {
+    "site_name": "Python Official Docs (Technical Documentation)",
+    "url": "https://docs.python.org/3/tutorial/introduction.html",
+    "ingestion_success": true,
+    "chunk_count": 40,
+    "questions": [
+      {
+        "question": "How do you start the Python interpreter?",
+        "retrieved_chunks": [
+          {
+            "similarity": 0.4814,
+            "preview": "3.1. Using Python as a CalculatorÂ¶\nLetâs try some simple Python commands.  Start the interpreter and wait for the\nprimary prompt, >>>.  (It shouldnât"
+          },
+          {
+            "similarity": 0.4516,
+            "preview": "You can use the âCopyâ button (it appears in the upper-right corner when hovering over or tapping a code example), which strips prompts and omits outp"
+          },
+          {
+            "similarity": 0.4343,
+            "preview": "3. An Informal Introduction to PythonÂ¶\nIn the following examples, input and output are distinguished by the presence or absence of prompts (>>> and â"
+          },
+          {
+            "similarity": 0.3937,
+            "preview": "- The body of the loop is indented: indentation is Pythonâs way of grouping statements. At the interactive prompt, you have to type a tab or space(s) "
+          },
+          {
+            "similarity": 0.341,
+            "preview": "'\"Yes,\" they said.'\n>>> '\"Isn\\'t,\" they said.'\n'\"Isn\\'t,\" they said.'\nIn the Python shell, the string definition and output string can look\ndifferent."
+          }
+        ],
+        "answer": "I couldn't find that information on this page.",
+        "avg_similarity": 0.4204,
+        "top_similarity": 0.4814,
+        "grounded": false
+      },
+      {
+        "question": "What is the result of 17 / 3 in Python according to the docs?",
+        "retrieved_chunks": [
+          {
+            "similarity": 0.6278,
+            "preview": ">>> 17 / 3  # classic division returns a float\n5.666666666666667\n>>>\n>>> 17 // 3  # floor division discards the fractional part\n5\n>>> 17 % 3  # the % "
+          },
+          {
+            "similarity": 0.4723,
+            "preview": ">>> 4 * 3.75 - 1\n14.0\nIn interactive mode, the last printed expression is assigned to the variable\n_.  This means that when you are using Python as a "
+          },
+          {
+            "similarity": 0.4424,
+            "preview": "3.1. Using Python as a CalculatorÂ¶\nLetâs try some simple Python commands.  Start the interpreter and wait for the\nprimary prompt, >>>.  (It shouldnât"
+          },
+          {
+            "similarity": 0.4039,
+            "preview": "4\n>>> 50 - 5*6\n20\n>>> (50 - 5*6) / 4\n5.0\n>>> 8 / 5  # division always returns a floating-point number\n1.6\nThe integer numbers (e.g. 2, 4, 20) have typ"
+          },
+          {
+            "similarity": 0.4001,
+            "preview": "- printf-style String Formatting\n- The old formatting operations invoked when strings are the left operand of the - %operator are described in more de"
+          }
+        ],
+        "answer": "5.666666666666667 (classic division returns a float)",
+        "avg_similarity": 0.4693,
+        "top_similarity": 0.6278,
+        "grounded": true
+      },
+      {
+        "question": "How do you write comments in Python?",
+        "retrieved_chunks": [
+          {
+            "similarity": 0.6294,
+            "preview": "You can use the âCopyâ button (it appears in the upper-right corner when hovering over or tapping a code example), which strips prompts and omits outp"
+          },
+          {
+            "similarity": 0.6058,
+            "preview": "start of a line or following whitespace or code, but not within a string\nliteral.  A hash character within a string literal is just a hash character.\n"
+          },
+          {
+            "similarity": 0.5141,
+            "preview": ">>> 3 * 'un' + 'ium'\n'unununium'\nTwo or more string literals (i.e. the ones enclosed between quotes) next to each other are automatically concatenated"
+          },
+          {
+            "similarity": 0.5071,
+            "preview": "'\"Yes,\" they said.'\n>>> '\"Isn\\'t,\" they said.'\n'\"Isn\\'t,\" they said.'\nIn the Python shell, the string definition and output string can look\ndifferent."
+          },
+          {
+            "similarity": 0.5034,
+            "preview": "- The body of the loop is indented: indentation is Pythonâs way of grouping statements. At the interactive prompt, you have to type a tab or space(s) "
+          }
+        ],
+        "answer": "Comments in Python start with the hash character, #, and extend to the end of the physical line.",
+        "avg_similarity": 0.552,
+        "top_similarity": 0.6294,
+        "grounded": true
+      }
+    ]
+  },
+  {
+    "site_name": "AP News Article (News)",
+    "url": "https://www.standard-journal.com/ap/national/ap-news-summary-at-8-29-p-m-edt/article_060e7929-b855-5b79-8287-5fe9dc321648.html",
+    "ingestion_success": true,
+    "chunk_count": 5,
+    "questions": [
+      {
+        "question": "What did Jensen Huang say about AI and society?",
+        "retrieved_chunks": [
+          {
+            "similarity": 0.7684,
+            "preview": ". But as the head of a computer chip company now developing AI systems, Huang has felt obligated to respond to critics who warn of job losses and thre"
+          },
+          {
+            "similarity": 0.749,
+            "preview": "AP Exclusive: Nvidia's Jensen Huang says society needs 'new social norms' in the age of AI"
+          },
+          {
+            "similarity": 0.7108,
+            "preview": "SHERMAN, Texas (AP) — Nvidia CEO Jensen Huang — whose work helped propel artificial intelligence — is stressing in an Associated Press interview that "
+          },
+          {
+            "similarity": 0.2293,
+            "preview": "accounts, the history behind an article."
+          },
+          {
+            "similarity": 0.0821,
+            "preview": "Keep it Clean. Please avoid obscene, vulgar, lewd,\nracist or sexually-oriented language. PLEASE TURN OFF YOUR CAPS LOCK. Don't Threaten. Threats of ha"
+          }
+        ],
+        "answer": "Jensen Huang said that society needs to create \"new social norms\" in the age of AI and that everybody should use AI. He also stated that society has no choice but to change with the advent of AI, and he is optimistic about its potential to rapidly change society, creating faster economic growth and more scientific breakthroughs.",
+        "avg_similarity": 0.5079,
+        "top_similarity": 0.7684,
+        "grounded": true
+      },
+      {
+        "question": "Where was the interview conducted?",
+        "retrieved_chunks": [
+          {
+            "similarity": 0.3662,
+            "preview": "accounts, the history behind an article."
+          },
+          {
+            "similarity": 0.1772,
+            "preview": ". But as the head of a computer chip company now developing AI systems, Huang has felt obligated to respond to critics who warn of job losses and thre"
+          },
+          {
+            "similarity": 0.1214,
+            "preview": "SHERMAN, Texas (AP) — Nvidia CEO Jensen Huang — whose work helped propel artificial intelligence — is stressing in an Associated Press interview that "
+          },
+          {
+            "similarity": 0.1117,
+            "preview": "AP Exclusive: Nvidia's Jensen Huang says society needs 'new social norms' in the age of AI"
+          },
+          {
+            "similarity": 0.0288,
+            "preview": "Keep it Clean. Please avoid obscene, vulgar, lewd,\nracist or sexually-oriented language. PLEASE TURN OFF YOUR CAPS LOCK. Don't Threaten. Threats of ha"
+          }
+        ],
+        "answer": "I couldn't find that information on this page.",
+        "avg_similarity": 0.1611,
+        "top_similarity": 0.3662,
+        "grounded": false
+      },
+      {
+        "question": "What is Jensen Huang's role at Nvidia?",
+        "retrieved_chunks": [
+          {
+            "similarity": 0.5616,
+            "preview": "SHERMAN, Texas (AP) — Nvidia CEO Jensen Huang — whose work helped propel artificial intelligence — is stressing in an Associated Press interview that "
+          },
+          {
+            "similarity": 0.5215,
+            "preview": "AP Exclusive: Nvidia's Jensen Huang says society needs 'new social norms' in the age of AI"
+          },
+          {
+            "similarity": 0.5113,
+            "preview": ". But as the head of a computer chip company now developing AI systems, Huang has felt obligated to respond to critics who warn of job losses and thre"
+          },
+          {
+            "similarity": 0.1647,
+            "preview": "accounts, the history behind an article."
+          },
+          {
+            "similarity": 0.0031,
+            "preview": "Keep it Clean. Please avoid obscene, vulgar, lewd,\nracist or sexually-oriented language. PLEASE TURN OFF YOUR CAPS LOCK. Don't Threaten. Threats of ha"
+          }
+        ],
+        "answer": "Jensen Huang is the CEO of Nvidia.",
+        "avg_similarity": 0.3524,
+        "top_similarity": 0.5616,
+        "grounded": true
+      }
+    ]
+  }
+]
