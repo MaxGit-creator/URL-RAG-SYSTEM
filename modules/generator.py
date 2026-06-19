@@ -3,6 +3,8 @@
 import os
 from groq import Groq
 from dotenv import load_dotenv
+from modules.config import get_secret
+
 
 load_dotenv()
 
@@ -68,7 +70,7 @@ def generate_answer(question: str, chunks: list[dict]) -> str:
     prompt = build_prompt(question, chunks)
 
     # Step 3 — Initialize Groq client
-    client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+    client = Groq(api_key=get_secret("GROQ_API_KEY"))
 
     # Step 4 — Generate answer
     response = client.chat.completions.create(

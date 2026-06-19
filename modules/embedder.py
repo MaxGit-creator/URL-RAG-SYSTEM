@@ -7,6 +7,7 @@ import weaviate.classes as wvc
 from weaviate.classes.config import Property, DataType
 from sentence_transformers import SentenceTransformer
 from dotenv import load_dotenv
+from modules.config import get_secret
 
 # Load environment variables
 load_dotenv()
@@ -19,8 +20,7 @@ EMBEDDING_MODEL = "all-mpnet-base-v2"
 EMBEDDING_DIM = 768
 BATCH_SIZE = 10  # chunks per batch
 
-# Load model once at module level
-# _embedder_model = SentenceTransformer(EMBEDDING_MODEL)
+
 _embedder_model = None
 
 
@@ -52,8 +52,8 @@ def connect_weaviate():
     Connects to Weaviate Cloud using credentials
     from .env file. Returns the client object.
     """
-    weaviate_url = os.getenv("WEAVIATE_URL")
-    weaviate_api_key = os.getenv("WEAVIATE_API_KEY")
+    weaviate_url     = get_secret("WEAVIATE_URL")
+    weaviate_api_key = get_secret("WEAVIATE_API_KEY")
 
     if not weaviate_url or not weaviate_api_key:
         raise ValueError(

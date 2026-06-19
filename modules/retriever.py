@@ -6,6 +6,7 @@ import weaviate.classes as wvc
 from weaviate.classes.query import MetadataQuery
 from sentence_transformers import SentenceTransformer
 from dotenv import load_dotenv
+from modules.config import get_secret
 
 load_dotenv()
 
@@ -44,8 +45,10 @@ def connect_weaviate():
     Connects to Weaviate Cloud using credentials
     from .env file. Returns the client object.
     """
-    weaviate_url = os.getenv("WEAVIATE_URL")
-    weaviate_api_key = os.getenv("WEAVIATE_API_KEY")
+    from modules.config import get_secret
+
+    weaviate_url     = get_secret("WEAVIATE_URL")
+    weaviate_api_key = get_secret("WEAVIATE_API_KEY")
 
     if not weaviate_url or not weaviate_api_key:
         raise ValueError(
